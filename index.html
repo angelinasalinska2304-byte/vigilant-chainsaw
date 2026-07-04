@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee House</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2 class="logo"> Coffee House</h2>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Головна</a></li>
+<li><a href="#about">Про нас</a></li>
+<li><a href="#menu">Меню</a></li>
+<li><a href="#contact">Контакти</a></li>
+</ul>
+
+<div class="burger" id="burger">
+☰
+</div>
+
+</nav>
+
+<section class="hero" id="home">
+
+<h1>Кава, яка надихає</h1>
+
+<p>Свіжообсмажені зерна • Авторські десерти • Затишна атмосфера</p>
+
+<a href="#menu" class="btn">Переглянути меню</a>
+
+</section>
+
+</header>
+
+<section id="about" class="about">
+
+
+
+<div class="about-text">
+
+    <span class="subtitle">Про нас</span>
+
+    <h2>Місце, де кожна чашка кави має свою історію </h2>
+
+    <p>
+        У Coffee House ми віримо, що кава — це більше, ніж напій.
+        Це затишні зустрічі, ранковий настрій і теплі моменти.
+        Ми використовуємо добірні зерна арабіки, натуральні інгредієнти
+        та готуємо кожне замовлення з турботою.
+    </p>
+
+    <div class="about-cards">
+
+        <div class="info">
+            <h3> Добірні зерна</h3>
+            <p>Свіже обсмаження та насичений смак.</p>
+        </div>
+
+        <div class="info">
+            <h3> Свіжа випічка</h3>
+            <p>Домашні десерти щодня.</p>
+        </div>
+
+        <div class="info">
+            <h3> Затишна атмосфера</h3>
+            <p>Ідеальне місце для роботи та відпочинку.</p>
+        </div>
+
+        <div class="info">
+            <h3> Безкоштовний Wi-Fi</h3>
+            <p>Працюй або навчайся з комфортом.</p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+<section id="menu" >
+
+    <h2>Наше меню</h2>
+
+    <div class="menu-buttons">
+
+        <button class="active">Напої</button>
+        <button>Десерти</button>
+        <button>Сніданки</button>
+        <button>Холодні напої</button>
+
+    </div>
+
+    <div class="menu-content">
+
+        <!-- НАПОЇ -->
+        <div class="category active">
+
+            <div class="card">
+                <img src="images/espresso.JPG" alt="Espresso">
+                <div class="content">
+                    <h3>Espresso</h3>
+                    <p>Міцний класичний еспресо.</p>
+                    <span>65 ₴</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/cappuccino.JPG" alt="Cappuccino">
+                <div class="content">
+                    <h3>Cappuccino</h3>
+                    <p>Еспресо з молочною пінкою.</p>
+                    <span>90 ₴</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/latte.JPG" alt="Latte">
+                <div class="content">
+                    <h3>Latte</h3>
+                    <p>Ніжний молочний смак.</p>
+                    <span>95 ₴</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ДЕСЕРТИ -->
+        <div class="category">
+
+            <div class="card">
+                <img src="images/cheesecake.JPG" alt="Чизкейк">
+                <div class="content">
+                    <h3>Чизкейк</h3>
+                    <p>Домашній вершковий чизкейк.</p>
+                    <span>120 ₴</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/croissant.JPG" alt="Круасан">
+                <div class="content">
+                    <h3>Круасан</h3>
+                    <p>З шоколадом або мигдалем.</p>
+                    <span>85 ₴</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/cake.JPG" alt="Торт">
+                <div class="content">
+                    <h3>Шоколадний торт</h3>
+                    <p>Насичений шоколадний смак.</p>
+                    <span>135 ₴</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- СНІДАНКИ -->
+        <div class="category">
+
+            <div class="card">
+                <img src="images/toast.JPG" alt="Тост">
+                <div class="content">
+                    <h3>Авокадо-тост</h3>
+                    <p>Авокадо, яйце пашот, зелень.</p>
+                    <span>185 ₴</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/pancakes.JPG" alt="Панкейки">
+                <div class="content">
+                    <h3>Панкейки</h3>
+                    <p>З ягодами та кленовим сиропом.</p>
+                    <span>170 ₴</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ХОЛОДНІ НАПОЇ -->
+        <div class="category">
+
+            <div class="card">
+                <img src="images/icedlatte.JPG" alt="Ice Latte">
+                <div class="content">
+                    <h3>Ice Latte</h3>
+                    <p>Освіжаючий латте з льодом.</p>
+                    <span>110 ₴</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/lemonade.JPG" alt="Лимонад">
+                <div class="content">
+                    <h3>Лимонад</h3>
+                    <p>Домашній лимонад із м'ятою.</p>
+                    <span>95 ₴</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Контакти</h2>
+
+<p>📍 м. Ковель</p>
+
+<p>📞 +380 99 341 30 55</p>
+
+<p>🕒 Щодня 08:00–22:00</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Coffee House.</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
